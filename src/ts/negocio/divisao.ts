@@ -1,0 +1,12 @@
+import elemento from "../interfaces/elemento";
+import Visitante from "../interfaces/visitante";
+import CalculoDois from "./calculoDois";
+
+export default class Divisao implements Visitante{
+    visitar(elemento: elemento): void {
+        let calculo = elemento as CalculoDois
+        let divisao = calculo.n1 / calculo.n2
+        console.log(`Resultado da divisão: ${divisao}`);
+    }
+}
+
